@@ -1,0 +1,8 @@
+{
+  "quantity": 5,
+  "options": {
+    "housing": 1,
+    "mount": 2,
+    "sensor": 1
+  }
+}

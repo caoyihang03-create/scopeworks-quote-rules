@@ -1,0 +1,43 @@
+{
+  "version": "fictional-kit-2026.1",
+  "currency": "USD",
+  "base": {
+    "unitMinor": 12000,
+    "tiers": [
+      {
+        "minQty": 5,
+        "unitMinor": 10500
+      }
+    ]
+  },
+  "options": {
+    "mount": {
+      "unitMinor": 1500,
+      "maxQty": 2,
+      "tiers": [
+        {
+          "minQty": 10,
+          "unitMinor": 1250
+        }
+      ]
+    },
+    "sensor": {
+      "unitMinor": 3200,
+      "requires": [
+        "mount"
+      ],
+      "excludes": [
+        "blank"
+      ]
+    },
+    "blank": {
+      "unitMinor": 400
+    },
+    "housing": {
+      "unitMinor": 2300,
+      "requires": [
+        "sensor"
+      ]
+    }
+  }
+}

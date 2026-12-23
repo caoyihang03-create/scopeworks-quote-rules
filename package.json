@@ -1,0 +1,16 @@
+{
+  "name": "scopeworks-quote-rules",
+  "version": "0.1.0",
+  "description": "Deterministic configurable product quotes with auditable rules",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": "./src/engine.mjs",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node cli.mjs examples/catalog.json examples/request.json"
+  }
+}
